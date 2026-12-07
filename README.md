@@ -40,16 +40,16 @@ I'm building my foundation in **Python, SQL, C, and Object-Oriented Programming*
 
 ## Education & Courses
 
-- 🎓 **B.Sc. in Software Engineering** — in progress (2024 – July 2028)
+- 🎓 **B.Sc. in Software Engineering** — In Progress (2024 – Expected July 2028)
 - ✅ Introduction to Interaction Design (UX/UI) — Apple Developer Academy
-- ✅ Version Control (Git & GitHub)
-- ✅ Object-Oriented Programming Fundamentals
-- ✅ Design for Non-Designers
-- 🍎 Software Testing Fundamentals — Apple Developer Academy *(in progress)*
-- 🐍 Python Programming — Data Science Academy
-- 🗄️ Data Modeling · Database Implementation
-- ☁️ Microsoft Azure · Azure Machine Learning
-- 📊 Introduction to Data Science · Power BI for Data Analysis
+- ✅ Version Control with Git & GitHub
+- 💻 **Python Programming** — APIs, automation, scripting and object-oriented programming
+- ⚙️ **Back-end Development** — FastAPI, REST APIs, HTTP and API development
+- 🗄️ **Databases** — SQL, SQLite, PostgreSQL and database modeling
+- 🐳 **DevOps & CI/CD** — Docker, Docker Compose and GitHub Actions
+- 🤖 **AI Engineering Fundamentals** — LLMs, AI Agents, API integration, tools and MCP fundamentals
+- 🧪 **Software Testing & Code Quality** — Pytest, Ruff and automated testing
+- ☁️ **Cloud & Data Fundamentals** — Microsoft Azure, Azure Machine Learning, Data Science and Power BI *(in-process)*
 
 ---
 
