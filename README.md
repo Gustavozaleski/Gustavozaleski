@@ -1,80 +1,125 @@
-## Hi, call me Gus 👋
+# 👋 Hey, I'm Gus!
 
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:00F7FF,100:0051ff&height=120&section=header"/>
-</p>
+\<p align="center">
+&#x20; \<img src="[https://capsule-render.vercel.app/api?type=rect&color=0:0B1020,50:102A43,100:00D9FF&height=3](https://capsule-render.vercel.app/api?type=rect\&color=0:0B1020,50:102A43,100:00D9FF\&height=3)" width="100%"/>
+\</p>
 
-<p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com/?color=00F7FF&size=35&center=true&vCenter=true&width=900&lines=Hi,+I'm+Gustavo+Zaleski;Software+Engineering+Student;Back-End+Developer+in+the+Making;Python+%7C+SQL+%7C+OOP+%7C+Git;Back-End+with+a+UX/UI+Mindset" />
-</p>
+\<p align="center">
+&#x20; \<img src="[https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&weight=500&size=24&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=700&lines=Software+Engineering+Student;Back-End+Development;Python+%7C+FastAPI+%7C+SQL;Exploring+AI+Engineering+%26+Agents](https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono\&weight=500\&size=24\&duration=3000\&pause=1000\&color=38BDF8\&center=true\&vCenter=true\&width=700\&lines=Software+Engineering+Student;Back-End+Development;Python+%7C+FastAPI+%7C+SQL;Exploring+AI+Engineering+%26+Agents)" />
+\</p>
 
----
-
-## About Me
-
-I'm a **Software Engineering student** (started in 2024, expected graduation in July 2028), based in **Porto Alegre, Brazil**, focused on **Back-End development**.
-
-I'm building my foundation in **Python, SQL, C, and Object-Oriented Programming**, with a strong interest in **databases, APIs, system design, and software testing**. What sets me apart is that I also have hands-on knowledge of **UX/UI and interaction design**, so I like to build systems that work well behind the scenes *and* make sense for the people who use them.
-
-<p align="center">
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/gustavo-ramos-zaleski-806b07255/)
-[![Email](https://img.shields.io/badge/Email-gustavozaleski440@gmail.com-red?style=for-the-badge&logo=gmail&logoColor=white)](mailto:gustavozaleski440@gmail.com)
-
-</p>
+\<p align="center">
+&#x20; \<a href="[https://www.linkedin.com/in/gustavo-ramos-zaleski-806b07255/](https://www.linkedin.com/in/gustavo-ramos-zaleski-806b07255/)">
+&#x20;   \<img src="[https://img.shields.io/badge/LinkedIn-0F172A?style=for-the-badge&logo=linkedin&logoColor=38BDF8](https://img.shields.io/badge/LinkedIn-0F172A?style=for-the-badge\&logo=linkedin\&logoColor=38BDF8)"/>
+&#x20; \</a>
+&#x20; \<a href="mailto\:gustavozaleski440\@gmail.com">
+&#x20;   \<img src="[https://img.shields.io/badge/Email-0F172A?style=for-the-badge&logo=gmail&logoColor=38BDF8](https://img.shields.io/badge/Email-0F172A?style=for-the-badge\&logo=gmail\&logoColor=38BDF8)"/>
+&#x20; \</a>
+\</p>
 
 ---
 
-## Skills
+## `01` — About Me
 
-- **Back-End & Programming:** Python, C, Object-Oriented Programming
-- **Databases:** SQL, SQL Server, MySQL, Data Modeling, Database Implementation
-- **Version Control:** Git & GitHub
-- **UX/UI:** Interaction Design, design principles for non-designers
-- **Software Testing:** testing fundamentals (in progress)
-- **Cloud:** Microsoft Azure
-- **Data (complementary):** Power BI, Excel, Exploratory Data Analysis, Azure Machine Learning
-- **Languages:** Portuguese (native), English (intermediate)
+I'm **Gustavo Zaleski**, a Software Engineering student based in Porto Alegre, Brazil.
 
----
+Currently building my skills in **Back-End Development and AI Engineering**, with a strong interest in designing APIs, building automated systems, working with databases, and exploring intelligent agents.
 
-## Education & Courses
+My current learning journey involves:
 
-- 🎓 **B.Sc. in Software Engineering** — In Progress (2024 – Expected July 2028)
-- ✅ Introduction to Interaction Design (UX/UI) — Apple Developer Academy
-- ✅ Version Control with Git & GitHub
-- 💻 **Python Programming** — APIs, automation, scripting and object-oriented programming
-- ⚙️ **Back-end Development** — FastAPI, REST APIs, HTTP and API development
-- 🗄️ **Databases** — SQL, SQLite, PostgreSQL and database modeling
-- 🐳 **DevOps & CI/CD** — Docker, Docker Compose and GitHub Actions
-- 🤖 **AI Engineering Fundamentals** — LLMs, AI Agents, API integration, tools and MCP fundamentals
-- 🧪 **Software Testing & Code Quality** — Pytest, Ruff and automated testing
-- ☁️ **Cloud & Data Fundamentals** — Microsoft Azure, Azure Machine Learning, Data Science and Power BI *(in-process)*
+- Building REST APIs with Python and FastAPI.
+- Working with relational databases and SQL.
+- Containerizing applications with Docker.
+- Implementing CI/CD workflows with GitHub Actions.
+- Exploring LLMs, AI Agents, tools and MCP.
+- Applying software engineering principles to real-world projects.
+
+I also have a background in **UX/UI and Interaction Design**, which helps me consider both technical implementation and user experience.
+
+> Building, breaking, learning, and improving — one commit at a time.
 
 ---
 
-## Languages and Tools
+## `02` — Tech Stack
 
-<p align="center">
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" height="50"/>
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/c/c-original.svg" height="50"/>
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" height="50"/>
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/microsoftsqlserver/microsoftsqlserver-plain.svg" height="50"/>
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" height="50"/>
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" height="50"/>
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/azure/azure-original.svg" height="50"/>
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/figma/figma-original.svg" height="50"/>
-</p>
+### Backend & Programming
 
-<p align="center">
-<img src="https://upload.wikimedia.org/wikipedia/commons/c/cf/New_Power_BI_Logo.svg" height="45"/>
-<img src="https://upload.wikimedia.org/wikipedia/commons/7/73/Microsoft_Excel_2013-2019_logo.svg" height="45"/>
-</p>
+\<p>   \<img src="[https://skillicons.dev/icons?i=python,fastapi,c&theme=dark](https://skillicons.dev/icons?i=python,fastapi,c\&theme=dark)" /> \</p>
 
+### Databases & Infrastructure
 
-<p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com/?color=00F7FF&size=22&center=true&vCenter=true&width=600&lines=Thanks+for+visiting+my+profile...;See+you+in+the+next+commit!;Closing+terminal...;Goodbye+👋" />
-</p>
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:00F7FF,100:0051ff&height=120&section=footer"/>
-</p>
+\<p>
+&#x20; \<img src="[https://skillicons.dev/icons?i=sqlite,postgres,docker,githubactions&theme=dark](https://skillicons.dev/icons?i=sqlite,postgres,docker,githubactions\&theme=dark)" />
+\</p>
+
+### Development Tools
+
+\<p>   \<img src="[https://skillicons.dev/icons?i=git,github,vscode,linux&theme=dark](https://skillicons.dev/icons?i=git,github,vscode,linux\&theme=dark)" /> \</p>
+
+### AI & Cloud
+
+\<p>   \<img src="[https://skillicons.dev/icons?i=azure&theme=dark](https://skillicons.dev/icons?i=azure\&theme=dark)" /> \</p>
+
+**Currently exploring:** LLMs, OpenRouter, AI Agents, MCP, RAG and AI-powered automation.
+
+---
+
+## `03` — Featured Projects
+
+### 🤖 AI Agent — Calculator
+
+An experimental AI agent project focused on learning how LLMs interact with external tools and execute functions.
+
+**Concepts:** Python · LLM APIs · Tool Calling · Agent Architecture
+
+### ⚙️ FastAPI — Backend Development
+
+A practical backend development project focused on building REST APIs and understanding application architecture.
+
+**Concepts:** Python · FastAPI · SQL · Docker · GitHub Actions
+
+---
+
+## `04` — Education & Learning
+
+🎓 **B.Sc. in Software Engineering**
+2024 – Expected July 2028
+
+**Apple Developer Academy**
+
+- Introduction to Interaction Design (UX/UI)
+- Version Control (Git & GitHub)
+
+**Additional Learning**
+
+- Python Programming — Data Science Academy
+- Back-End Development — FastAPI and REST APIs
+- SQL, SQLite, PostgreSQL and Database Modeling
+- Docker, Docker Compose and CI/CD
+- Software Testing — Pytest
+- Code Quality — Ruff
+- AI Engineering Fundamentals — LLMs, Agents and MCP
+- Microsoft Azure, Azure Machine Learning and Power BI
+
+---
+
+## `05` — GitHub Activity
+
+\<p align="center">   \<img height="165" src="[https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME&show_icons=true&theme=transparent&hide_border=true&title_color=38BDF8&icon_color=38BDF8&text_color=C9D1D9&rank_icon=github](https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME\&show_icons=true\&theme=transparent\&hide_border=true\&title_color=38BDF8\&icon_color=38BDF8\&text_color=C9D1D9\&rank_icon=github)"/>   \<img height="165" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_GITHUB_USERNAME&layout=compact&theme=transparent&hide_border=true&title_color=38BDF8&text_color=C9D1D9](https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_GITHUB_USERNAME\&layout=compact\&theme=transparent\&hide_border=true\&title_color=38BDF8\&text_color=C9D1D9)"/> \</p>
+
+\<p align="center">   \<img src="[https://github-readme-streak-stats.herokuapp.com/?user=YOUR_GITHUB_USERNAME&theme=transparent&hide_border=true&ring=38BDF8&fire=38BDF8&currStreakLabel=38BDF8](https://github-readme-streak-stats.herokuapp.com/?user=YOUR_GITHUB_USERNAME\&theme=transparent\&hide_border=true\&ring=38BDF8\&fire=38BDF8\&currStreakLabel=38BDF8)"/> \</p>
+
+---
+
+## `06` — Beyond the Code
+
+- 🌎 Interested in international opportunities and collaborative environments.
+- 🧠 Constantly learning about software architecture and artificial intelligence.
+- 🚀 Passionate about building projects that solve real problems.
+- 📚 Always looking for new challenges and opportunities to grow.
+
+---
+
+\<p align="center">   \<img src="[https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&size=16&duration=3500&pause=1200&color=38BDF8&center=true&vCenter=true&width=500&lines=Thanks+for+stopping+by!;Keep+learning.+Keep+building.;See+you+in+the+next+commit+%F0%9F%91%8B](https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono\&size=16\&duration=3500\&pause=1200\&color=38BDF8\&center=true\&vCenter=true\&width=500\&lines=Thanks+for+stopping+by!;Keep+learning.+Keep+building.;See+you+in+the+next+commit+%F0%9F%91%8B)"/> \</p>
+
+\<p align="center">   \<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:00D9FF,100:0B1020&height=100&section=footer](https://capsule-render.vercel.app/api?type=waving\&color=0:00D9FF,100:0B1020\&height=100\&section=footer)"/> \</p>
