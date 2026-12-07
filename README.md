@@ -112,12 +112,12 @@ A practical backend development project focused on building REST APIs and unders
 ## `05` — GitHub Activity
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=GustavozaleskiE&show_icons=true&theme=transparent&hide_border=true&title_color=38BDF8&icon_color=38BDF8&text_color=C9D1D9&rank_icon=github"/>
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Gustavozalesk&layout=compact&theme=transparent&hide_border=true&title_color=38BDF8&text_color=C9D1D9"/>
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Gustavozaleski&show_icons=true&theme=transparent&hide_border=true&title_color=38BDF8&icon_color=38BDF8&text_color=C9D1D9&rank_icon=github"/>
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Gustavozaleski&layout=compact&theme=transparent&hide_border=true&title_color=38BDF8&text_color=C9D1D9"/>
 </p>
 
 <p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Gustavozalesk&theme=transparent&hide_border=true&ring=38BDF8&fire=38BDF8&currStreakLabel=38BDF8"/>
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Gustavozaleski&theme=transparent&hide_border=true&ring=38BDF8&fire=38BDF8&currStreakLabel=38BDF8"/>
 </p>
 
 ---
