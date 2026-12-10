@@ -1,141 +1,150 @@
-# 👋 Hey, I'm Gus!
+# 👋 Olá, eu sou o Gus!
 
-\<p align="center">
-&#x20; \<img src="[https://capsule-render.vercel.app/api?type=rect&color=0:171512,50:3B3025,100\:D6B98C&height=3](https://capsule-render.vercel.app/api?type=rect\&color=0:171512,50:3B3025,100\:D6B98C\&height=3)" width="100%"/>
-\</p>
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:171512,50:3B3025,100:D6B98C&height=3" width="100%"/>
+</p>
 
-\<p align="center">   \<img src="[https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&weight=500&size=24&duration=3000&pause=1000&color=D6B98C&center=true&vCenter=true&width=700&lines=Software+Engineering+Student;Back-End+Development;Python+%7C+FastAPI+%7C+SQL;Generative+AI+%26+AI+Engineering;Exploring+Cloud+%26+AWS](https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono\&weight=500\&size=24\&duration=3000\&pause=1000\&color=D6B98C\&center=true\&vCenter=true\&width=700\&lines=Software+Engineering+Student;Back-End+Development;Python+%7C+FastAPI+%7C+SQL;Generative+AI+%26+AI+Engineering;Exploring+Cloud+%26+AWS)" /> \</p>
+<p align="center">
+  <img src="https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&weight=500&size=24&duration=3000&pause=1000&color=D6B98C&center=true&vCenter=true&width=700&lines=Estudante+de+Engenharia+de+Software;Desenvolvimento+Back-End;Python+%7C+FastAPI+%7C+SQL;IA+Generativa+%26+Engenharia+de+IA;Explorando+Computação+em+Nuvem+%26+AWS" />
+</p>
 
-\<p align="center">   \<a href="[https://www.linkedin.com/in/gustavo-ramos-zaleski-806b07255/](https://www.linkedin.com/in/gustavo-ramos-zaleski-806b07255/)">     \<img src="[https://img.shields.io/badge/LinkedIn-3B3025?style=for-the-badge&logo=linkedin&logoColor=D6B98C](https://img.shields.io/badge/LinkedIn-3B3025?style=for-the-badge\&logo=linkedin\&logoColor=D6B98C)"/>   \</a>   \<a href="mailto\:gustavozaleski440\@gmail.com">     \<img src="[https://img.shields.io/badge/Email-3B3025?style=for-the-badge&logo=gmail&logoColor=D6B98C](https://img.shields.io/badge/Email-3B3025?style=for-the-badge\&logo=gmail\&logoColor=D6B98C)"/>   \</a> \</p>
-
----
-
-## `01` — About Me
-
-I'm **Gustavo Zaleski**, a Software Engineering student based in Porto Alegre, Brazil.
-
-Currently developing my skills in **Back-End Development, Generative AI and AI Engineering**, with a strong interest in building scalable APIs, intelligent agents, automated systems and cloud-based applications.
-
-My current learning journey involves:
-
-- Building REST APIs with Python, FastAPI and SQLAlchemy.
-- Working with relational databases, SQL and PostgreSQL.
-- Containerizing applications with Docker.
-- Implementing CI/CD workflows with GitHub Actions.
-- Exploring Generative AI, LLMs, AI Agents, Tool Calling and MCP.
-- Learning cloud computing and AWS services.
-- Applying software engineering principles to real-world projects.
-
-I also have a background in **UX/UI and Interaction Design**, which helps me consider both technical implementation and user experience.
-
-> Building, breaking, learning, and improving — one commit at a time.
+<p align="center">
+  <a href="https://www.linkedin.com/in/gustavo-ramos-zaleski-806b07255/">
+    <img src="https://img.shields.io/badge/LinkedIn-3B3025?style=for-the-badge&logo=linkedin&logoColor=D6B98C"/>
+  </a>
+  <a href="mailto:gustavozaleski440@gmail.com">
+    <img src="https://img.shields.io/badge/E--mail-3B3025?style=for-the-badge&logo=gmail&logoColor=D6B98C"/>
+  </a>
+</p>
 
 ---
 
-## `02` — Tech Stack
+## `01` — Sobre Mim
 
-### Backend & Programming
+Sou **Gustavo Zaleski**, estudante de Engenharia de Software, residente em Porto Alegre, Brasil.
 
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=python,fastapi,c&theme=dark](https://skillicons.dev/icons?i=python,fastapi,c\&theme=dark)" />
-\</p>
+Atualmente, estou desenvolvendo minhas habilidades em **Desenvolvimento Back-End, Inteligência Artificial Generativa e Engenharia de IA**, com grande interesse na construção de APIs escaláveis, agentes inteligentes, sistemas automatizados e aplicações em nuvem.
 
-### Databases & Infrastructure
+Minha jornada de aprendizado envolve:
 
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=sqlite,postgres,docker,githubactions&theme=dark](https://skillicons.dev/icons?i=sqlite,postgres,docker,githubactions\&theme=dark)" />
-\</p>
+- Desenvolvimento de APIs REST com Python, FastAPI e SQLAlchemy.
+- Trabalho com bancos de dados relacionais, SQL e PostgreSQL.
+- Conteinerização de aplicações com Docker.
+- Implementação de fluxos de CI/CD com GitHub Actions.
+- Exploração de IA Generativa, LLMs, Agentes de IA, Tool Calling e MCP.
+- Aprendizado sobre computação em nuvem e serviços da AWS.
+- Aplicação de princípios de engenharia de software em projetos reais.
 
-### Development Tools
+Também tenho conhecimentos em **UX/UI e Design de Interação**, que me ajudam a considerar tanto a implementação técnica quanto a experiência do usuário.
 
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=git,github,vscode,linux&theme=dark](https://skillicons.dev/icons?i=git,github,vscode,linux\&theme=dark)" />
-\</p>
-
-### Cloud Computing
-
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=aws,azure&theme=dark](https://skillicons.dev/icons?i=aws,azure\&theme=dark)" />
-\</p>
-
-### Generative AI & AI Engineering
-
-**Currently exploring:** Generative AI, LLMs, OpenRouter, AI Agents, Tool Calling, MCP, RAG and AI-powered automation.
+> Construindo, errando, aprendendo e evoluindo — um commit de cada vez.
 
 ---
 
-## `03` — Featured Projects
+## `02` — Tecnologias e Ferramentas
 
-### 🤖 AI Agent — Calculator
+### Back-End e Programação
 
-An experimental AI agent project focused on understanding how LLMs interact with external tools, execute functions and solve tasks through structured tool calling.
+<p>
+  <img src="https://skillicons.dev/icons?i=python,fastapi,c&theme=dark" />
+</p>
 
-**Concepts:** Python · Generative AI · LLM APIs · Tool Calling · Agent Architecture
+### Bancos de Dados e Infraestrutura
 
-### ⚙️ FastAPI — Backend Development
+<p>
+  <img src="https://skillicons.dev/icons?i=sqlite,postgres,docker,githubactions&theme=dark" />
+</p>
 
-A backend development project focused on building REST APIs, database integration and modern software deployment practices.
+### Ferramentas de Desenvolvimento
 
-**Technologies:** Python · FastAPI · SQLAlchemy · PostgreSQL · Supabase · Docker · GitHub Actions · CI/CD
+<p>
+  <img src="https://skillicons.dev/icons?i=git,github,vscode,linux&theme=dark" />
+</p>
 
-**Live API:** [Access the deployed FastAPI application](https://fastapi-main-005c508.onrender.com/)
+### Computação em Nuvem
 
-**API Documentation:** [Explore the API](https://fastapi-main-005c508.onrender.com/docs)
+<p>
+  <img src="https://skillicons.dev/icons?i=aws,azure&theme=dark" />
+</p>
+
+### IA Generativa e Engenharia de IA
+
+**Atualmente explorando:** Inteligência Artificial Generativa, LLMs, OpenRouter, Agentes de IA, Tool Calling, MCP, RAG e automação com inteligência artificial.
 
 ---
 
-## `04` — Education & Learning
+## `03` — Projetos em Destaque
 
-🎓 **B.Sc. in Software Engineering**
-2024 – Expected July 2028
+### 🤖 Agente de IA — Calculadora
+
+Projeto experimental de agente de inteligência artificial, desenvolvido para compreender como LLMs interagem com ferramentas externas, executam funções e resolvem tarefas por meio de chamadas estruturadas de ferramentas (*Tool Calling*).
+
+**Conceitos:** Python · IA Generativa · APIs de LLMs · Tool Calling · Arquitetura de Agentes
+
+### ⚙️ FastAPI — Desenvolvimento Back-End
+
+Projeto de desenvolvimento back-end com foco na construção de APIs REST, integração com bancos de dados e práticas modernas de implantação de aplicações.
+
+**Tecnologias:** Python · FastAPI · SQLAlchemy · PostgreSQL · Supabase · Docker · GitHub Actions · CI/CD
+
+**API em produção:** [Acessar aplicação FastAPI](https://fastapi-main-005c508.onrender.com/)
+
+**Documentação da API:** [Explorar documentação](https://fastapi-main-005c508.onrender.com/docs)
+
+---
+
+## `04` — Formação e Aprendizado
+
+🎓 **Bacharelado em Engenharia de Software**  
+2024 – Previsão de conclusão: julho de 2028
 
 **Apple Developer Academy**
 
-- Introduction to Interaction Design (UX/UI)
-- Version Control (Git & GitHub)
+- Introdução ao Design de Interação (UX/UI).
+- Controle de Versão (Git e GitHub).
 
-**Additional Learning**
+**Aprendizados Complementares**
 
-- Python Programming — Data Science Academy
-- Back-End Development — FastAPI and REST APIs
-- SQL, SQLite, PostgreSQL and Database Modeling
-- Docker, Docker Compose and CI/CD
-- Software Testing — Pytest
-- Code Quality — Ruff
-- Generative AI and LLM Fundamentals
-- AI Agents, Tool Calling and MCP
-- Cloud Computing — AWS and Microsoft Azure
-- Azure Machine Learning and Power BI
-
----
-
-## `05` — GitHub Activity
-
-\<p align="center">
-&#x20; \<img height="165" src="[https://github-readme-stats.vercel.app/api?username=Gustavozaleski&show_icons=true&theme=transparent&hide_border=true&title_color=D6B98C&icon_color=A58B68&text_color=E8DDC9&rank_icon=github](https://github-readme-stats.vercel.app/api?username=Gustavozaleski\&show_icons=true\&theme=transparent\&hide_border=true\&title_color=D6B98C\&icon_color=A58B68\&text_color=E8DDC9\&rank_icon=github)"/>
-&#x20; \<img height="165" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=Gustavozaleski&layout=compact&theme=transparent&hide_border=true&title_color=D6B98C&text_color=E8DDC9](https://github-readme-stats.vercel.app/api/top-langs/?username=Gustavozaleski\&layout=compact\&theme=transparent\&hide_border=true\&title_color=D6B98C\&text_color=E8DDC9)"/>
-\</p>
-
-\<p align="center">
-&#x20; \<img src="[https://github-readme-streak-stats.herokuapp.com/?user=Gustavozaleski&theme=transparent&hide_border=true&ring=D6B98C&fire=A58B68&currStreakLabel=D6B98C](https://github-readme-streak-stats.herokuapp.com/?user=Gustavozaleski\&theme=transparent\&hide_border=true\&ring=D6B98C\&fire=A58B68\&currStreakLabel=D6B98C)"/>
-\</p>
+- Programação em Python — Data Science Academy.
+- Desenvolvimento Back-End — FastAPI e APIs REST.
+- SQL, SQLite, PostgreSQL e Modelagem de Dados.
+- Docker, Docker Compose e CI/CD.
+- Testes de Software — Pytest.
+- Qualidade de Código — Ruff.
+- Fundamentos de IA Generativa e LLMs.
+- Agentes de IA, Tool Calling e MCP.
+- Computação em Nuvem — AWS e Microsoft Azure.
+- Azure Machine Learning e Power BI.
 
 ---
 
-## `06` — Beyond the Code
+## `05` — Atividade no GitHub
 
-- 🌎 Interested in international opportunities and collaborative environments.
-- 🧠 Constantly learning about software architecture and artificial intelligence.
-- ☁️ Exploring cloud computing and AWS.
-- 🚀 Passionate about building projects that solve real problems.
-- 📚 Always looking for new challenges and opportunities to grow.
+<p align="center">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Gustavozaleski&show_icons=true&theme=transparent&hide_border=true&title_color=D6B98C&icon_color=A58B68&text_color=E8DDC9&rank_icon=github"/>
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Gustavozaleski&layout=compact&theme=transparent&hide_border=true&title_color=D6B98C&text_color=E8DDC9"/>
+</p>
+
+<p align="center">
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Gustavozaleski&theme=transparent&hide_border=true&ring=D6B98C&fire=A58B68&currStreakLabel=D6B98C"/>
+</p>
 
 ---
 
-\<p align="center">
-&#x20; \<img src="[https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&size=16&duration=3500&pause=1200&color=D6B98C&center=true&vCenter=true&width=500&lines=Thanks+for+stopping+by!;Keep+learning.+Keep+building.;See+you+in+the+next+commit+%F0%9F%91%8B](https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono\&size=16\&duration=3500\&pause=1200\&color=D6B98C\&center=true\&vCenter=true\&width=500\&lines=Thanks+for+stopping+by!;Keep+learning.+Keep+building.;See+you+in+the+next+commit+%F0%9F%91%8B)"/>
-\</p>
+## `06` — Além do Código
 
-\<p align="center">
-&#x20; \<img src="[https://capsule-render.vercel.app/api?type=waving&color=0\:D6B98C,100:171512&height=100&section=footer](https://capsule-render.vercel.app/api?type=waving\&color=0\:D6B98C,100:171512\&height=100\&section=footer)"/>
-\</p>
+- 🌎 Interessado em oportunidades internacionais e ambientes colaborativos.
+- 🧠 Sempre aprendendo sobre arquitetura de software e inteligência artificial.
+- ☁️ Explorando computação em nuvem e AWS.
+- 🚀 Apaixonado por desenvolver projetos que resolvam problemas reais.
+- 📚 Sempre em busca de novos desafios e oportunidades de crescimento.
+
+---
+
+<p align="center">
+  <img src="https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&size=16&duration=3500&pause=1200&color=D6B98C&center=true&vCenter=true&width=500&lines=Obrigado+pela+visita!;Continue+aprendendo.+Continue+construindo.;Até+o+próximo+commit+%F0%9F%91%8B"/>
+</p>
+
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:D6B98C,100:171512&height=100&section=footer"/>
+</p>
