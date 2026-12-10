@@ -1,21 +1,12 @@
 # 👋 Hey, I'm Gus!
 
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:0B1020,50:102A43,100:00D9FF&height=3" width="100%"/>
-</p>
+\<p align="center">
+&#x20; \<img src="[https://capsule-render.vercel.app/api?type=rect&color=0:171512,50:3B3025,100\:D6B98C&height=3](https://capsule-render.vercel.app/api?type=rect\&color=0:171512,50:3B3025,100\:D6B98C\&height=3)" width="100%"/>
+\</p>
 
-<p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&weight=500&size=24&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=700&lines=Software+Engineering+Student;Back-End+Development;Python+%7C+FastAPI+%7C+SQL;Generative+AI+%26+AI+Engineering;Exploring+Cloud+%26+AWS" />
-</p>
+\<p align="center">   \<img src="[https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&weight=500&size=24&duration=3000&pause=1000&color=D6B98C&center=true&vCenter=true&width=700&lines=Software+Engineering+Student;Back-End+Development;Python+%7C+FastAPI+%7C+SQL;Generative+AI+%26+AI+Engineering;Exploring+Cloud+%26+AWS](https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono\&weight=500\&size=24\&duration=3000\&pause=1000\&color=D6B98C\&center=true\&vCenter=true\&width=700\&lines=Software+Engineering+Student;Back-End+Development;Python+%7C+FastAPI+%7C+SQL;Generative+AI+%26+AI+Engineering;Exploring+Cloud+%26+AWS)" /> \</p>
 
-<p align="center">
-  <a href="https://www.linkedin.com/in/gustavo-ramos-zaleski-806b07255/">
-    <img src="https://img.shields.io/badge/LinkedIn-0F172A?style=for-the-badge&logo=linkedin&logoColor=38BDF8"/>
-  </a>
-  <a href="mailto:gustavozaleski440@gmail.com">
-    <img src="https://img.shields.io/badge/Email-0F172A?style=for-the-badge&logo=gmail&logoColor=38BDF8"/>
-  </a>
-</p>
+\<p align="center">   \<a href="[https://www.linkedin.com/in/gustavo-ramos-zaleski-806b07255/](https://www.linkedin.com/in/gustavo-ramos-zaleski-806b07255/)">     \<img src="[https://img.shields.io/badge/LinkedIn-3B3025?style=for-the-badge&logo=linkedin&logoColor=D6B98C](https://img.shields.io/badge/LinkedIn-3B3025?style=for-the-badge\&logo=linkedin\&logoColor=D6B98C)"/>   \</a>   \<a href="mailto\:gustavozaleski440\@gmail.com">     \<img src="[https://img.shields.io/badge/Email-3B3025?style=for-the-badge&logo=gmail&logoColor=D6B98C](https://img.shields.io/badge/Email-3B3025?style=for-the-badge\&logo=gmail\&logoColor=D6B98C)"/>   \</a> \</p>
 
 ---
 
@@ -45,27 +36,27 @@ I also have a background in **UX/UI and Interaction Design**, which helps me con
 
 ### Backend & Programming
 
-<p>
-  <img src="https://skillicons.dev/icons?i=python,fastapi,c&theme=dark" />
-</p>
+\<p>
+&#x20; \<img src="[https://skillicons.dev/icons?i=python,fastapi,c&theme=dark](https://skillicons.dev/icons?i=python,fastapi,c\&theme=dark)" />
+\</p>
 
 ### Databases & Infrastructure
 
-<p>
-  <img src="https://skillicons.dev/icons?i=sqlite,postgres,docker,githubactions&theme=dark" />
-</p>
+\<p>
+&#x20; \<img src="[https://skillicons.dev/icons?i=sqlite,postgres,docker,githubactions&theme=dark](https://skillicons.dev/icons?i=sqlite,postgres,docker,githubactions\&theme=dark)" />
+\</p>
 
 ### Development Tools
 
-<p>
-  <img src="https://skillicons.dev/icons?i=git,github,vscode,linux&theme=dark" />
-</p>
+\<p>
+&#x20; \<img src="[https://skillicons.dev/icons?i=git,github,vscode,linux&theme=dark](https://skillicons.dev/icons?i=git,github,vscode,linux\&theme=dark)" />
+\</p>
 
 ### Cloud Computing
 
-<p>
-  <img src="https://skillicons.dev/icons?i=aws,azure&theme=dark" />
-</p>
+\<p>
+&#x20; \<img src="[https://skillicons.dev/icons?i=aws,azure&theme=dark](https://skillicons.dev/icons?i=aws,azure\&theme=dark)" />
+\</p>
 
 ### Generative AI & AI Engineering
 
@@ -95,7 +86,7 @@ A backend development project focused on building REST APIs, database integratio
 
 ## `04` — Education & Learning
 
-🎓 **B.Sc. in Software Engineering**  
+🎓 **B.Sc. in Software Engineering**
 2024 – Expected July 2028
 
 **Apple Developer Academy**
@@ -120,14 +111,14 @@ A backend development project focused on building REST APIs, database integratio
 
 ## `05` — GitHub Activity
 
-<p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Gustavozaleski&show_icons=true&theme=transparent&hide_border=true&title_color=38BDF8&icon_color=38BDF8&text_color=C9D1D9&rank_icon=github"/>
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Gustavozaleski&layout=compact&theme=transparent&hide_border=true&title_color=38BDF8&text_color=C9D1D9"/>
-</p>
+\<p align="center">
+&#x20; \<img height="165" src="[https://github-readme-stats.vercel.app/api?username=Gustavozaleski&show_icons=true&theme=transparent&hide_border=true&title_color=D6B98C&icon_color=A58B68&text_color=E8DDC9&rank_icon=github](https://github-readme-stats.vercel.app/api?username=Gustavozaleski\&show_icons=true\&theme=transparent\&hide_border=true\&title_color=D6B98C\&icon_color=A58B68\&text_color=E8DDC9\&rank_icon=github)"/>
+&#x20; \<img height="165" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=Gustavozaleski&layout=compact&theme=transparent&hide_border=true&title_color=D6B98C&text_color=E8DDC9](https://github-readme-stats.vercel.app/api/top-langs/?username=Gustavozaleski\&layout=compact\&theme=transparent\&hide_border=true\&title_color=D6B98C\&text_color=E8DDC9)"/>
+\</p>
 
-<p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Gustavozaleski&theme=transparent&hide_border=true&ring=38BDF8&fire=38BDF8&currStreakLabel=38BDF8"/>
-</p>
+\<p align="center">
+&#x20; \<img src="[https://github-readme-streak-stats.herokuapp.com/?user=Gustavozaleski&theme=transparent&hide_border=true&ring=D6B98C&fire=A58B68&currStreakLabel=D6B98C](https://github-readme-streak-stats.herokuapp.com/?user=Gustavozaleski\&theme=transparent\&hide_border=true\&ring=D6B98C\&fire=A58B68\&currStreakLabel=D6B98C)"/>
+\</p>
 
 ---
 
@@ -141,10 +132,10 @@ A backend development project focused on building REST APIs, database integratio
 
 ---
 
-<p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&size=16&duration=3500&pause=1200&color=38BDF8&center=true&vCenter=true&width=500&lines=Thanks+for+stopping+by!;Keep+learning.+Keep+building.;See+you+in+the+next+commit+%F0%9F%91%8B"/>
-</p>
+\<p align="center">
+&#x20; \<img src="[https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&size=16&duration=3500&pause=1200&color=D6B98C&center=true&vCenter=true&width=500&lines=Thanks+for+stopping+by!;Keep+learning.+Keep+building.;See+you+in+the+next+commit+%F0%9F%91%8B](https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono\&size=16\&duration=3500\&pause=1200\&color=D6B98C\&center=true\&vCenter=true\&width=500\&lines=Thanks+for+stopping+by!;Keep+learning.+Keep+building.;See+you+in+the+next+commit+%F0%9F%91%8B)"/>
+\</p>
 
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:00D9FF,100:0B1020&height=100&section=footer"/>
-</p>
+\<p align="center">
+&#x20; \<img src="[https://capsule-render.vercel.app/api?type=waving&color=0\:D6B98C,100:171512&height=100&section=footer](https://capsule-render.vercel.app/api?type=waving\&color=0\:D6B98C,100:171512\&height=100\&section=footer)"/>
+\</p>
