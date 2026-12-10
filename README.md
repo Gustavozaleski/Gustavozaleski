@@ -5,7 +5,7 @@
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&weight=500&size=24&duration=3000&pause=1000&color=D6B98C&center=true&vCenter=true&width=700&lines=Estudante+de+Engenharia+de+Software;Desenvolvimento+Back-End;Python+%7C+FastAPI+%7C+SQL;IA+Generativa+%26+Engenharia+de+IA;Explorando+Computação+em+Nuvem+%26+AWS" />
+  <img src="https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&weight=500&size=24&duration=3000&pause=1000&color=D6B98C&center=true&vCenter=true&width=700&lines=Estudante+de+Engenharia+de+Software;Desenvolvimento+Back-End;Python+%7C+FastAPI+%7C+SQL;IA+Generativa+%26+Engenharia+de+IA;Explorando+Computa%C3%A7%C3%A3o+em+Nuvem+%26+AWS" />
 </p>
 
 <p align="center">
@@ -21,21 +21,20 @@
 
 ## `01` — Sobre Mim
 
-Sou **Gustavo Zaleski**, estudante de Engenharia de Software, residente em Porto Alegre, Brasil.
+Sou **Gustavo Zaleski**, estudante de Engenharia de Software, em Porto Alegre, Brasil.
 
-Atualmente, estou desenvolvendo minhas habilidades em **Desenvolvimento Back-End, Inteligência Artificial Generativa e Engenharia de IA**, com grande interesse na construção de APIs escaláveis, agentes inteligentes, sistemas automatizados e aplicações em nuvem.
+Atualmente, foco em **Desenvolvimento Back-End, Inteligência Artificial Generativa e Engenharia de IA**, com interesse na construção de APIs escaláveis, agentes inteligentes, sistemas automatizados e aplicações em nuvem.
 
-Minha jornada de aprendizado envolve:
+Minha jornada prática envolve:
 
 - Desenvolvimento de APIs REST com Python, FastAPI e SQLAlchemy.
-- Trabalho com bancos de dados relacionais, SQL e PostgreSQL.
-- Conteinerização de aplicações com Docker.
-- Implementação de fluxos de CI/CD com GitHub Actions.
-- Exploração de IA Generativa, LLMs, Agentes de IA, Tool Calling e MCP.
-- Aprendizado sobre computação em nuvem e serviços da AWS.
-- Aplicação de princípios de engenharia de software em projetos reais.
+- Bancos de dados relacionais, SQL, SQLite e PostgreSQL.
+- Conteinerização com Docker e Docker Compose.
+- Fluxos de CI/CD com GitHub Actions.
+- Exploração de IA Generativa, LLMs, Agentes de IA, Tool Calling, RAG e MCP.
+- Estudos em computação em nuvem (AWS e Azure) e engenharia de software aplicada.
 
-Também tenho conhecimentos em **UX/UI e Design de Interação**, que me ajudam a considerar tanto a implementação técnica quanto a experiência do usuário.
+Também tenho base em **UX/UI e Design de Interação**, ajudando a conectar implementação técnica e experiência do usuário.
 
 > Construindo, errando, aprendendo e evoluindo — um commit de cada vez.
 
@@ -69,7 +68,7 @@ Também tenho conhecimentos em **UX/UI e Design de Interação**, que me ajudam 
 
 ### IA Generativa e Engenharia de IA
 
-**Atualmente explorando:** Inteligência Artificial Generativa, LLMs, OpenRouter, Agentes de IA, Tool Calling, MCP, RAG e automação com inteligência artificial.
+**Atualmente explorando:** Inteligência Artificial Generativa, LLMs, OpenRouter, Agentes de IA, Tool Calling, MCP, RAG e automação com IA.
 
 ---
 
@@ -77,13 +76,13 @@ Também tenho conhecimentos em **UX/UI e Design de Interação**, que me ajudam 
 
 ### 🤖 Agente de IA — Calculadora
 
-Projeto experimental de agente de inteligência artificial, desenvolvido para compreender como LLMs interagem com ferramentas externas, executam funções e resolvem tarefas por meio de chamadas estruturadas de ferramentas (*Tool Calling*).
+Projeto experimental de agente de inteligência artificial desenvolvido para explorar a interação de LLMs com ferramentas externas, execução de funções e chamadas estruturadas (*Tool Calling*).
 
 **Conceitos:** Python · IA Generativa · APIs de LLMs · Tool Calling · Arquitetura de Agentes
 
 ### ⚙️ FastAPI — Desenvolvimento Back-End
 
-Projeto de desenvolvimento back-end com foco na construção de APIs REST, integração com bancos de dados e práticas modernas de implantação de aplicações.
+Projeto de back-end focado na construção de APIs REST, integração com banco de dados e deploy de aplicações.
 
 **Tecnologias:** Python · FastAPI · SQLAlchemy · PostgreSQL · Supabase · Docker · GitHub Actions · CI/CD
 
@@ -98,51 +97,44 @@ Projeto de desenvolvimento back-end com foco na construção de APIs REST, integ
 🎓 **Bacharelado em Engenharia de Software**  
 2024 – Previsão de conclusão: julho de 2028
 
-**Apple Developer Academy**
+**Estudos e Aprendizados Complementares**
 
-- Introdução ao Design de Interação (UX/UI).
-- Controle de Versão (Git e GitHub).
-
-**Aprendizados Complementares**
-
-- Programação em Python — Data Science Academy.
-- Desenvolvimento Back-End — FastAPI e APIs REST.
-- SQL, SQLite, PostgreSQL e Modelagem de Dados.
-- Docker, Docker Compose e CI/CD.
-- Testes de Software — Pytest.
-- Qualidade de Código — Ruff.
-- Fundamentos de IA Generativa e LLMs.
-- Agentes de IA, Tool Calling e MCP.
-- Computação em Nuvem — AWS e Microsoft Azure.
-- Azure Machine Learning e Power BI.
+- Python, SQL, SQLite, PostgreSQL e Modelagem de Dados.
+- Desenvolvimento Back-End com FastAPI e APIs REST.
+- Docker, Docker Compose e CI/CD com GitHub Actions.
+- Testes automatizados com Pytest e qualidade de código com Ruff.
+- Fundamentos de IA Generativa, LLMs, Agentes de IA, Tool Calling, RAG e MCP.
+- Computação em Nuvem (AWS e Microsoft Azure), Azure Machine Learning e Power BI.
+- Fundamentos de UX/UI, Design de Interação e Git/GitHub.
 
 ---
 
 ## `05` — Atividade no GitHub
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Gustavozaleski&show_icons=true&theme=transparent&hide_border=true&title_color=D6B98C&icon_color=A58B68&text_color=E8DDC9&rank_icon=github"/>
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Gustavozaleski&layout=compact&theme=transparent&hide_border=true&title_color=D6B98C&text_color=E8DDC9"/>
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Gustavozaleski&theme=dark&background=171512&ring=D6B98C&fire=A58B68&currStreakLabel=D6B98C&sideNums=E8DDC9&sideLabels=E8DDC9&dates=A58B68"/>
 </p>
 
 <p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Gustavozaleski&theme=transparent&hide_border=true&ring=D6B98C&fire=A58B68&currStreakLabel=D6B98C"/>
+  <a href="https://github.com/Gustavozaleski">
+    <img src="https://img.shields.io/badge/Perfil-Gustavozaleski-171512?style=for-the-badge&logo=github&logoColor=D6B98C"/>
+  </a>
 </p>
 
 ---
 
 ## `06` — Além do Código
 
-- 🌎 Interessado em oportunidades internacionais e ambientes colaborativos.
-- 🧠 Sempre aprendendo sobre arquitetura de software e inteligência artificial.
-- ☁️ Explorando computação em nuvem e AWS.
-- 🚀 Apaixonado por desenvolver projetos que resolvam problemas reais.
-- 📚 Sempre em busca de novos desafios e oportunidades de crescimento.
+- 🌎 Aberto a oportunidades e ambientes colaborativos.
+- 🧠 Foco contínuo em arquitetura de software e inteligência artificial.
+- ☁️ Praticando computação em nuvem e AWS.
+- 🚀 Construindo projetos aplicados para resolver problemas reais.
+- 📚 Em evolução constante.
 
 ---
 
 <p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&size=16&duration=3500&pause=1200&color=D6B98C&center=true&vCenter=true&width=500&lines=Obrigado+pela+visita!;Continue+aprendendo.+Continue+construindo.;Até+o+próximo+commit+%F0%9F%91%8B"/>
+  <img src="https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&size=16&duration=3500&pause=1200&color=D6B98C&center=true&vCenter=true&width=500&lines=Obrigado+pela+visita!;Continue+aprendendo.+Continue+construindo.;Até+o+pr%C3%B3ximo+commit+%F0%9F%91%8B"/>
 </p>
 
 <p align="center">
