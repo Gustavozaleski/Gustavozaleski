@@ -27,7 +27,7 @@ Foco o meu desenvolvimento em **Back-End, Inteligência Artificial Generativa e 
 
 - **Back-End & Dados:** APIs REST com Python, FastAPI, SQLAlchemy, SQL e PostgreSQL.
 - **Infraestrutura:** Conteinerização com Docker e pipelines de CI/CD com GitHub Actions.
-- **IA Aplicada:** Exploração de LLMs, Agentes de IA, Tool Calling, RAG e MCP.
+- **IA Aplicada:** Exploração de LLMs, Agentes de IA, Tool Calling, RAG e MCP
 - **Cloud & Produto:** Estudos em AWS/Azure aliados a noções de UX/UI e Design de Interação.
 
 > Construindo, errando, aprendendo e evoluindo — um commit de cada vez.
