@@ -27,7 +27,7 @@ Foco o meu desenvolvimento em **Back-End, Inteligência Artificial Generativa e 
 
 - **Back-End & Dados:** APIs REST com Python, FastAPI, SQLAlchemy, SQL e PostgreSQL.
 - **Infraestrutura:** Conteinerização com Docker e pipelines de CI/CD com GitHub Actions.
-- **IA Aplicada:** Exploração de LLMs, Agentes de IA, Tool Calling, RAG e MCP
+- **IA Aplicada:** Exploração de LLMs, Agentes de IA, Tool Calling, RAG e MCP.
 - **Cloud & Produto:** Estudos em AWS/Azure aliados a noções de UX/UI e Design de Interação.
 
 > Construindo, errando, aprendendo e evoluindo — um commit de cada vez.
@@ -60,7 +60,19 @@ Foco o meu desenvolvimento em **Back-End, Inteligência Artificial Generativa e 
 
 ---
 
-## `03` — Projetos em Destaque
+## `03` — Linguagens Mais Utilizadas
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Gustavozaleski&layout=compact&langs_count=8&theme=dark&bg_color=171512&title_color=D6B98C&text_color=E8DDC9&border_color=3B3025&hide_border=false" />
+</p>
+
+<p align="center">
+  <sub>Distribuição das linguagens presentes nos meus repositórios públicos do GitHub.</sub>
+</p>
+
+---
+
+## `04` — Projetos em Destaque
 
 ### 🤖 Agente de IA — Calculadora
 
@@ -78,7 +90,7 @@ API REST estruturada com foco em persistência relacional, conteinerização e d
 
 ---
 
-## `04` — Formação e Aprendizado
+## `05` — Formação e Aprendizado
 
 🎓 **Bacharelado em Engenharia de Software** — `2024 – 2028`
 
@@ -89,7 +101,7 @@ API REST estruturada com foco em persistência relacional, conteinerização e d
 
 ---
 
-## `05` — Atividade no GitHub
+## `06` — Atividade no GitHub
 
 <p align="center">
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=Gustavozaleski&theme=dark&background=171512&ring=D6B98C&fire=A58B68&currStreakLabel=D6B98C&sideNums=E8DDC9&sideLabels=E8DDC9&dates=A58B68&border=3B3025"/>
@@ -97,7 +109,7 @@ API REST estruturada com foco em persistência relacional, conteinerização e d
 
 ---
 
-## `06` — Além do Código
+## `07` — Além do Código
 
 - 🌎 Aberto a oportunidades internacionais e ambientes colaborativos.
 - 🧠 Foco contínuo em arquitetura de software e engenharia de IA.
