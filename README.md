@@ -21,7 +21,7 @@
 
 ## `01` — Sobre Mim
 
-Sou **Gustavo Zaleski**, estudante de Engenharia de Software em Porto Alegre, Brasil.
+Sou **Gustavo Zaleski**, estudante de Engenharia de Software em Porto Alegre, Brasil
 
 Foco o meu desenvolvimento em **Back-End, Inteligência Artificial Generativa e Engenharia de IA**, construindo APIs escaláveis, agentes inteligentes, automações e aplicações em nuvem.
 
