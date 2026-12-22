@@ -103,7 +103,7 @@ API REST estruturada com foco em persistência relacional, conteinerização e d
 - 🌎 Aberto a oportunidades internacionais e ambientes colaborativos.
 - 🧠 Foco contínuo em arquitetura de software e engenharia de IA.
 - ☁️ Aprofundando estudos em computação em nuvem e AWS.
-- 🚀 Construindo projetos aplicados para resolver problemas reais.
+- 🚀 Construindo projetos aplicados para resolver problemas reais
 
 ---
 
